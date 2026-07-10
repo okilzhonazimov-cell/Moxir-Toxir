@@ -1,0 +1,35 @@
+body {
+background-color: #f0f0f0;
+font-family: sans-serif;
+}
+
+h1 {
+text-align: center;
+margin-top: 50px;
+}
+
+#imageInput {
+display: block;
+margin: 20px auto;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+
+#imagePreview {
+display: block;
+margin: 20px auto;
+max-width: 500px;
+height: auto;
+}
+
+#prankButton {
+display: block;
+margin: 20px auto;
+padding: 10px 20px;
+background-color: #4CAF50;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
